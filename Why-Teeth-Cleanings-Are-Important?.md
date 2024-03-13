@@ -12,7 +12,7 @@ Teeth cleanings, also known as dental prophylaxis, involve the removal of plaque
 ![RVHR - 2024-03-13T152321 679](https://github.com/yourhealthysmile-AU/teeth-cleaning-cost/assets/117283174/1df3b573-0703-432d-a724-06a3b42090cd)
 
 ## The Cost of Teeth Cleanings in Australia
-While the benefits of teeth cleanings are undeniable, many individuals may be concerned about the cost of dental care. In Australia, the cost of teeth cleanings can vary depending on factors such as location, dental clinic, and individual oral health needs. However, the cost of preventive dental care, including regular cleanings, is generally more affordable than treating advanced dental problems that result from neglecting oral hygiene.
+While the benefits of teeth cleanings are undeniable, many individuals may be concerned about the cost of dental care. The [teeth cleaning cost Australia](https://yourhealthysmile.com.au/how-much-does-teeth-whitening-cost-in-australia/) can vary depending on factors such as location, dental clinic, and individual oral health needs. However, the cost of preventive dental care, including regular cleanings, is generally more affordable than treating advanced dental problems that result from neglecting oral hygiene.
 
 Teeth cleanings are an essential aspect of maintaining good oral health at every stage of life. By removing plaque, tartar, and bacteria from the teeth and gums, regular cleanings help prevent tooth decay, gum disease, and other dental issues. While the cost of teeth cleanings in Australia may vary, investing in preventive dental care is a worthwhile investment in your oral health and overall well-being.
 
